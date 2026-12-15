@@ -1,0 +1,28 @@
+cat << 'EOF' > .gitignore
+# Secrets & Environment Variables
+.env
+.env.*
+*.pem
+*.key
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs & Dependencies
+*.log
+node_modules/
+__pycache__/
+venv/
+.venv/
+dist/
+build/
+EOF
+
+model/
+data/
